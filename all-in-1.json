@@ -5,6 +5,8 @@
   "latest_version_code": 65,
   "latest_version_name": "1.0.7",
   "force_update": false,
-  "allowed_devices": {},
+  "allowed_devices": {
+    "SLH-412336": "LIFETIME"
+  },
   "update_apk_url": "https:\/\/raw.githubusercontent.com\/Soe347\/slh-master-hub\/main\/releases\/All_in_1_v1.0.7_08-12-2026.apk"
 }
