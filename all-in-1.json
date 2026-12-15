@@ -9,8 +9,10 @@
     "SLH-412336": "2027-12-09",
     "SLH-672554": "LIFETIME"
   },
-  "update_apk_url": "https://github.com/Soe347/slh-master-hub/releases/download/v1.0.28-b10028/All_in_1_v1.0.28_10-12-2026.apk",
+  "update_apk_url": "https:\/\/github.com\/Soe347\/slh-master-hub\/releases\/download\/v1.0.28-b10028\/All_in_1_v1.0.28_10-12-2026.apk",
   "device_models": {
     "SLH-672554": "samsung SM-A145F"
-  }
+  },
+  "broadcast_notice": "အားလုံးအားလုံးမင်္ဂလာပါခင်ဗျာ။",
+  "broadcast_notice_id": 1797345981052
 }
