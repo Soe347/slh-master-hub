@@ -18,10 +18,10 @@
   "vip_users": {
     "SLH-412336": {
       "active": true,
-      "days": 90,
-      "expiry_ms": 1805124780689,
-      "expiry_date": "2027-03-15",
-      "added_at": "2026-12-15 22:03"
+      "days": 30,
+      "expiry_ms": 1799941485253,
+      "expiry_date": "2027-01-14",
+      "expire_date": "2027-01-14"
     }
   },
   "allowed_ids": [
