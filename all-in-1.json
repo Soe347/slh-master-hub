@@ -14,5 +14,17 @@
     "SLH-672554": "samsung SM-A145F"
   },
   "broadcast_notice": "အားလုံးအားလုံးမင်္ဂလာပါခင်ဗျာ။",
-  "broadcast_notice_id": 1797345981052
+  "broadcast_notice_id": 1797345981052,
+  "vip_users": {
+    "SLH-412336": {
+      "active": true,
+      "days": 90,
+      "expiry_ms": 1805124780689,
+      "expiry_date": "2027-03-15",
+      "added_at": "2026-12-15 22:03"
+    }
+  },
+  "allowed_ids": [
+    "SLH-412336"
+  ]
 }
