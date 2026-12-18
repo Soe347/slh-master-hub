@@ -6,12 +6,13 @@
   "latest_version_name": "1.0.22",
   "force_update": false,
   "allowed_devices": {
-    "SLH-412336": "2027-03-18",
+    "SLH-412336": "2027-12-18",
     "SLH-672554": "LIFETIME"
   },
   "update_apk_url": "https:\/\/github.com\/Soe347\/slh-master-hub\/releases\/download\/v1.0.22-b10022\/All_in_1_v1.0.22_16-12-2026.apk",
   "device_models": {
-    "SLH-672554": "samsung SM-A145F"
+    "SLH-672554": "samsung SM-A145F",
+    "SLH-412336": "Redmi M2101K7BG"
   },
   "broadcast_notice": "အားလုံးမင်္ဂလာပါမိတ်ဆွေတို့",
   "broadcast_notice_id": 1797419234155,
